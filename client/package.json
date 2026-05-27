@@ -16,7 +16,7 @@
     "cypress": "cypress open",
     "cypress:headless": "cypress run",
     "eject": "react-scripts eject",
-    "lint": "eslint src --ext .js,.jsx"
+    "lint": "eslint src"
   },
   "eslintConfig": {
     "extends": [
@@ -36,10 +36,13 @@
     ]
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^14.5.2",
     "eslint": "^8.57.1",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^17.6.0",
     "react-scripts": "5.0.1"
   }
 }

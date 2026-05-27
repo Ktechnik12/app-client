@@ -7,3 +7,6 @@
 [![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=Ktechnik12_app-client&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=Ktechnik12_app-client)
 
 [![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=Ktechnik12_app-client&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=Ktechnik12_app-client)
+
+
+Obraz: https://hub.docker.com/repository/docker/ktechnik/zad7-client/general
